@@ -1,8 +1,10 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
+
     <head>
         <meta charset="UTF-8">
         <title>"Anime Haven"align="center"</title>
+        <link rel="stylesheet" href="style.css">
     </head>
 
 
@@ -26,15 +28,39 @@
         </nav>
 
         <header>
-            <h1>Welcome to Anime Haven</h1>
-            <h4>By Sofia Martinez</h4>
+            <h1>Contact Us</h1>
+            <p>Get in touch with us!</p>
         </header>
+        
+        <main>
+            <section>
+                <h2>Contact Form</h2>
+                <form onsubmit="return validateForm()">
 
-        <p> Welcome to the world of fantasy. On my website you can find all the anime merchandise of your dreams!</p>
+                    <label for="full-name">Name:</label>
+                    <input type="text" id="full-name" name="full-name" required><br><br>
+
+                    <label for="email">Email:</label>
+                    <input type="text" id="email" name="email" required><br><br>
+
+                    <label for="Contact-type">Preferred Contact Type:</label>
+                    <select id="Contact-type" name="Contact-type" required>
+                        <option value="email">Email</option>
+                        <option value="phone">Phone</option>
+                        <option value="none">None</option>
+                    </select><br><br>
+
+                    <label for="message">Message:</label>
+                    <textarea id="message" name="message" required></textarea><br><br>
+
+                    <input type="submit" value="Submit">
+                </form>
+                </section>
+        </main>
+
+        <footer>
+            <p>Copyright © 2026 Anime Haven. All rights reserved.</p>
+        </footer>
+
     </body>
-
-    <footer>
-        <p>Copyright © 2026 Anime Haven. All rights reserved.</p>
-    </footer>
-
 </html>
